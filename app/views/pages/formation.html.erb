@@ -1,0 +1,105 @@
+<!-- Page Header -->
+<section class="page-header">
+  <div class="container">
+    <p class="page-subtitle">Académie</p>
+    <h1 class="page-title">Formation <span class="text-gold">Barbier</span></h1>
+    <nav aria-label="breadcrumb">
+      <ol class="breadcrumb">
+        <li class="breadcrumb-item"><%= link_to "Accueil", root_path %></li>
+        <li class="breadcrumb-item active" aria-current="page">Formation</li>
+      </ol>
+    </nav>
+  </div>
+</section>
+
+<!-- Page Content -->
+<section class="page-content">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-8 mx-auto">
+        <div class="content-section">
+          <h2 class="section-title">Devenez Maître Barbier</h2>
+          <p>
+            L'Académie des Maîtres Barbiers Perruquiers forme les barbiers de demain. Notre programme de formation complet vous transmet le savoir-faire traditionnel et les techniques modernes du métier.
+          </p>
+          <p>
+            Que vous soyez débutant ou professionnel souhaitant perfectionner vos compétences, nos formations s'adaptent à votre niveau et à vos objectifs.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="row g-4 mt-4">
+      <div class="col-lg-6">
+        <div class="feature-card">
+          <div class="feature-icon">
+            <i class="fas fa-cut"></i>
+          </div>
+          <h4>Formation Initiale - 12 semaines</h4>
+          <p>Formation complète pour débutants : techniques de coupe, taille de barbe, rasage traditionnel, relation client et gestion de salon.</p>
+          <p class="text-gold fw-bold mt-3">À partir de 4 500€</p>
+        </div>
+      </div>
+
+      <div class="col-lg-6">
+        <div class="feature-card">
+          <div class="feature-icon">
+            <i class="fas fa-star"></i>
+          </div>
+          <h4>Perfectionnement - 4 semaines</h4>
+          <p>Pour les barbiers confirmés : techniques avancées, coupe au rasoir, design de barbe et tendances actuelles.</p>
+          <p class="text-gold fw-bold mt-3">À partir de 2 000€</p>
+        </div>
+      </div>
+
+      <div class="col-lg-6">
+        <div class="feature-card">
+          <div class="feature-icon">
+            <i class="fas fa-magic"></i>
+          </div>
+          <h4>Masterclass Rasage - 1 semaine</h4>
+          <p>Maîtrisez l'art du rasage traditionnel au coupe-chou : préparation de la peau, techniques et soins.</p>
+          <p class="text-gold fw-bold mt-3">À partir de 800€</p>
+        </div>
+      </div>
+
+      <div class="col-lg-6">
+        <div class="feature-card">
+          <div class="feature-icon">
+            <i class="fas fa-briefcase"></i>
+          </div>
+          <h4>Gestion de Salon - 2 semaines</h4>
+          <p>Apprenez à gérer votre salon : comptabilité, marketing, management d'équipe et fidélisation client.</p>
+          <p class="text-gold fw-bold mt-3">À partir de 1 200€</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="row mt-5">
+      <div class="col-lg-8 mx-auto">
+        <div class="content-section">
+          <h2 class="section-title">Pourquoi nous choisir ?</h2>
+          <ul>
+            <li>Formateurs expérimentés avec plus de 15 ans de métier</li>
+            <li>Pratique sur clients réels dès la 2ème semaine</li>
+            <li>Certification reconnue par la profession</li>
+            <li>Accompagnement à l'insertion professionnelle</li>
+            <li>Accès à notre réseau de salons pour stages</li>
+            <li>Formation éligible au CPF</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA Section -->
+<section class="cta-section">
+  <div class="container">
+    <h3>Prêt à devenir barbier ?</h3>
+    <p>Contactez-nous pour recevoir notre brochure et planifier un entretien.</p>
+    <%= link_to contact_path, class: "btn btn-gold btn-lg" do %>
+      <i class="fas fa-envelope me-2"></i>Demander une brochure
+    <% end %>
+  </div>
+</section>

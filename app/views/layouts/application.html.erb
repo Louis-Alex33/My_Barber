@@ -1,18 +1,266 @@
 <!DOCTYPE html>
-<html>
+<html lang="fr">
   <head>
-    <title>MyBarber</title>
+    <title>Les Maîtres Barbiers Perruquiers | L'Excellence du Barbier Traditionnel</title>
+    <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="description" content="Les Maîtres Barbiers Perruquiers - L'art du barbier traditionnel sublimé par l'excellence moderne. 10 salons à Paris et Marseille. Réservez votre rendez-vous.">
     <%= csrf_meta_tags %>
-    <%= csp_meta_tag %>
+
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css" crossorigin="anonymous">
 
     <%= stylesheet_link_tag "application", "data-turbo-track": "reload" %>
     <%= javascript_importmap_tags %>
   </head>
 
-  <body><%= render "shared/navbar" %>
-<%= render "shared/flashes" %>
+  <body>
+    <%= render "shared/navbar" %>
+    <%= render "shared/flashes" %>
 
-    <%= yield %>
+    <main>
+      <%= yield %>
+    </main>
+
+    <!-- AOS Animation Library -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <!-- Leaflet JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js" crossorigin="anonymous"></script>
+
+    <script>
+      // Wait for Leaflet to load, then initialize
+      function waitForLeaflet(callback, maxAttempts = 50) {
+        let attempts = 0;
+        const check = function() {
+          attempts++;
+          if (typeof L !== 'undefined') {
+            callback();
+          } else if (attempts < maxAttempts) {
+            setTimeout(check, 100);
+          }
+        };
+        check();
+      }
+
+      // Initialize AOS when available
+      function initAOS() {
+        if (typeof AOS !== 'undefined') {
+          AOS.init({
+            duration: 800,
+            easing: 'ease-out-cubic',
+            once: true,
+            offset: 50
+          });
+        }
+      }
+
+      // Main initialization function
+      function initPage() {
+        initAOS();
+
+        const navbar = document.getElementById('main-navbar');
+        if (!navbar) return;
+
+        // Navbar scroll effect
+        function handleScroll() {
+          if (window.scrollY > 50) {
+            navbar.classList.add('scrolled');
+          } else {
+            navbar.classList.remove('scrolled');
+          }
+        }
+
+        window.addEventListener('scroll', handleScroll);
+        handleScroll();
+
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+          anchor.addEventListener('click', function(e) {
+            const targetId = this.getAttribute('href');
+            if (targetId !== '#') {
+              e.preventDefault();
+              const target = document.querySelector(targetId);
+              if (target) {
+                const navbarHeight = navbar.offsetHeight;
+                const targetPosition = target.getBoundingClientRect().top + window.pageYOffset - navbarHeight;
+                window.scrollTo({
+                  top: targetPosition,
+                  behavior: 'smooth'
+                });
+              }
+            }
+          });
+        });
+
+        // Initialize Map if element exists
+        const mapElement = document.getElementById('salons-map');
+        if (mapElement) {
+          // Check if map is already initialized
+          if (mapElement.classList.contains('leaflet-container')) {
+            // Map already exists, just invalidate size
+            if (window.salonsMap) {
+              window.salonsMap.invalidateSize();
+            }
+          } else {
+            waitForLeaflet(function() {
+              initSalonsMap();
+            });
+          }
+        }
+
+        // Refresh AOS
+        if (typeof AOS !== 'undefined') {
+          AOS.refresh();
+        }
+      }
+
+      // Run on initial page load
+      document.addEventListener('DOMContentLoaded', initPage);
+
+      // Run on Turbo navigation (for Rails 7 with Turbo)
+      document.addEventListener('turbo:load', initPage);
+
+      // Salons Map Initialization
+      function initSalonsMap() {
+        // Salon locations data
+        const salons = [
+          { id: 'apennins', name: 'Apennins', address: '75017 Paris', lat: 48.8924, lng: 2.3108, city: 'paris' },
+          { id: 'coetlogon', name: 'Coëtlogon', address: '75006 Paris', lat: 48.8494, lng: 2.3265, city: 'paris' },
+          { id: 'folie', name: 'Folie', address: '75011 Paris', lat: 48.8566, lng: 2.3802, city: 'paris' },
+          { id: 'trudaine', name: 'Trudaine', address: '75009 Paris', lat: 48.8817, lng: 2.3472, city: 'paris' },
+          { id: 'seche', name: 'Séché', address: '75015 Paris', lat: 48.8421, lng: 2.2967, city: 'paris' },
+          { id: 'gambetta', name: 'Gambetta', address: '75020 Paris', lat: 48.8651, lng: 2.3985, city: 'paris' },
+          { id: 'turenne', name: 'Turenne', address: '75003 Paris', lat: 48.8631, lng: 2.3636, city: 'paris' },
+          { id: 'bergere', name: 'Bergère', address: '75009 Paris', lat: 48.8738, lng: 2.3442, city: 'paris' },
+          { id: 'longchamp', name: 'Longchamp', address: '75016 Paris', lat: 48.8637, lng: 2.2769, city: 'paris' },
+          { id: 'saint-catherine', name: 'Saint Catherine', address: '13007 Marseille', lat: 43.2867, lng: 5.3625, city: 'marseille' }
+        ];
+
+        // Custom gold marker icon
+        const goldIcon = L.divIcon({
+          className: 'custom-marker',
+          html: `<div style="
+            background: #C9A227;
+            width: 30px;
+            height: 30px;
+            border-radius: 50% 50% 50% 0;
+            transform: rotate(-45deg);
+            border: 3px solid #0A1628;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+          "><i class="fas fa-cut" style="
+            transform: rotate(45deg);
+            color: #0A1628;
+            font-size: 12px;
+          "></i></div>`,
+          iconSize: [30, 30],
+          iconAnchor: [15, 30],
+          popupAnchor: [0, -30]
+        });
+
+        // Initialize map centered on France
+        try {
+          const map = L.map('salons-map', {
+            scrollWheelZoom: false
+          }).setView([46.603354, 2.5], 6);
+
+          // Add tile layer (CartoDB Positron for elegant look)
+          L.tileLayer('https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png', {
+            attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors &copy; <a href="https://carto.com/attributions">CARTO</a>',
+            subdomains: 'abcd',
+            maxZoom: 19
+          }).addTo(map);
+
+        // Store markers for filtering
+        const markers = {};
+        const markerGroup = L.featureGroup().addTo(map);
+
+        // Add markers for each salon
+        salons.forEach(salon => {
+          const marker = L.marker([salon.lat, salon.lng], { icon: goldIcon })
+            .bindPopup(`
+              <div class="salon-popup">
+                <h4>${salon.name}</h4>
+                <p><i class="fas fa-map-pin"></i>${salon.address}</p>
+                <a href="#reservation" class="popup-btn">Réserver</a>
+              </div>
+            `);
+          marker.salonData = salon;
+          markers[salon.id] = marker;
+          markerGroup.addLayer(marker);
+        });
+
+        // Fit bounds to show all markers
+        map.fitBounds(markerGroup.getBounds().pad(0.1));
+
+        // Filter buttons functionality
+        document.querySelectorAll('.map-filter').forEach(btn => {
+          btn.addEventListener('click', function() {
+            const city = this.dataset.city;
+
+            // Update active state
+            document.querySelectorAll('.map-filter').forEach(b => b.classList.remove('active'));
+            this.classList.add('active');
+
+            // Clear and re-add markers based on filter
+            markerGroup.clearLayers();
+
+            if (city === 'all') {
+              Object.values(markers).forEach(marker => markerGroup.addLayer(marker));
+              map.fitBounds(markerGroup.getBounds().pad(0.1));
+            } else {
+              Object.values(markers).forEach(marker => {
+                if (marker.salonData.city === city) {
+                  markerGroup.addLayer(marker);
+                }
+              });
+              if (markerGroup.getLayers().length > 0) {
+                map.fitBounds(markerGroup.getBounds().pad(0.1));
+              }
+            }
+          });
+        });
+
+        // Click on salon card to focus on map
+        document.querySelectorAll('.salon-link[data-focus]').forEach(link => {
+          link.addEventListener('click', function(e) {
+            e.preventDefault();
+            const salonId = this.dataset.focus;
+            const marker = markers[salonId];
+
+            if (marker) {
+              // Scroll to map
+              document.querySelector('.map-container').scrollIntoView({
+                behavior: 'smooth',
+                block: 'center'
+              });
+
+              // Zoom to marker and open popup
+              setTimeout(() => {
+                map.setView(marker.getLatLng(), 15, { animate: true });
+                marker.openPopup();
+              }, 500);
+            }
+          });
+        });
+
+        // Store map reference globally for potential future use
+        window.salonsMap = map;
+
+        // Force map to recalculate its size after a short delay
+        setTimeout(function() {
+          map.invalidateSize();
+        }, 100);
+
+        } catch (error) {
+          console.error('Error initializing map:', error);
+        }
+      }
+    </script>
   </body>
 </html>

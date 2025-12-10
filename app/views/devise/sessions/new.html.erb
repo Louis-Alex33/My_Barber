@@ -1,20 +1,75 @@
-<h2>Log in</h2>
+<div class="devise-container">
+  <div class="devise-card">
+    <%= link_to root_path, class: "devise-logo" do %>
+      <span class="brand-main">Les Maîtres</span>
+      <span class="brand-sub">Barbiers Perruquiers</span>
+    <% end %>
 
-<%= simple_form_for(resource, as: resource_name, url: session_path(resource_name)) do |f| %>
-  <div class="form-inputs">
-    <%= f.input :email,
-                required: false,
-                autofocus: true,
-                input_html: { autocomplete: "email" } %>
-    <%= f.input :password,
-                required: false,
-                input_html: { autocomplete: "current-password" } %>
-    <%= f.input :remember_me, as: :boolean if devise_mapping.rememberable? %>
+    <div class="devise-header">
+      <span class="devise-subtitle">Espace Client</span>
+      <h1 class="devise-title">Bon <span>retour</span></h1>
+    </div>
+
+    <div class="devise-form-card">
+      <div class="devise-form">
+        <%= simple_form_for(resource, as: resource_name, url: session_path(resource_name)) do |f| %>
+          <div class="form-inputs">
+            <%= f.input :email,
+                        required: false,
+                        autofocus: true,
+                        label: "Adresse email",
+                        placeholder: "votre@email.com",
+                        input_html: { autocomplete: "email" } %>
+            <%= f.input :password,
+                        required: false,
+                        label: "Mot de passe",
+                        placeholder: "Votre mot de passe",
+                        input_html: { autocomplete: "current-password" } %>
+            <%= f.input :remember_me,
+                        as: :boolean,
+                        label: "Se souvenir de moi" if devise_mapping.rememberable? %>
+          </div>
+
+          <div class="form-actions">
+            <%= f.button :submit, "Se connecter" %>
+          </div>
+        <% end %>
+
+        <div class="devise-footer">
+          <div class="devise-links">
+            <%- if devise_mapping.recoverable? %>
+              <%= link_to new_password_path(resource_name) do %>
+                <i class="fas fa-key"></i> Mot de passe oublié ?
+              <% end %>
+            <% end %>
+          </div>
+
+          <div class="divider">ou</div>
+
+          <div class="devise-links">
+            <%- if devise_mapping.registerable? %>
+              <%= link_to new_registration_path(resource_name), class: "primary-link" do %>
+                <i class="fas fa-user-plus"></i> Créer un compte
+              <% end %>
+            <% end %>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="devise-features">
+      <div class="feature-item">
+        <i class="fas fa-calendar-check"></i>
+        <span>Réservation rapide</span>
+      </div>
+      <div class="feature-item">
+        <i class="fas fa-gift"></i>
+        <span>Offres exclusives</span>
+      </div>
+      <div class="feature-item">
+        <i class="fas fa-history"></i>
+        <span>Historique RDV</span>
+      </div>
+    </div>
   </div>
-
-  <div class="form-actions">
-    <%= f.button :submit, "Log in" %>
-  </div>
-<% end %>
-
-<%= render "devise/shared/links" %>
+</div>

@@ -1,35 +1,74 @@
-<h2>Edit <%= resource_name.to_s.humanize %></h2>
-
-<%= simple_form_for(resource, as: resource_name, url: registration_path(resource_name), html: { method: :put }) do |f| %>
-  <%= f.error_notification %>
-
-  <div class="form-inputs">
-    <%= f.input :email, required: true, autofocus: true %>
-
-    <% if devise_mapping.confirmable? && resource.pending_reconfirmation? %>
-      <p>Currently waiting confirmation for: <%= resource.unconfirmed_email %></p>
+<div class="devise-container devise-edit-container">
+  <div class="devise-card">
+    <%= link_to root_path, class: "devise-logo" do %>
+      <span class="brand-main">Les Maîtres</span>
+      <span class="brand-sub">Barbiers Perruquiers</span>
     <% end %>
 
-    <%= f.input :password,
-                hint: "leave it blank if you don't want to change it",
-                required: false,
-                input_html: { autocomplete: "new-password" } %>
-    <%= f.input :password_confirmation,
-                required: false,
-                input_html: { autocomplete: "new-password" } %>
-    <%= f.input :current_password,
-                hint: "we need your current password to confirm your changes",
-                required: true,
-                input_html: { autocomplete: "current-password" } %>
+    <div class="devise-header">
+      <span class="devise-subtitle">Mon Espace</span>
+      <h1 class="devise-title">Mon <span>Profil</span></h1>
+    </div>
+
+    <div class="devise-form-card">
+      <div class="devise-form">
+        <%= simple_form_for(resource, as: resource_name, url: registration_path(resource_name), html: { method: :put }) do |f| %>
+          <%= f.error_notification %>
+
+          <div class="form-inputs">
+            <%= f.input :email,
+                        required: true,
+                        autofocus: true,
+                        label: "Adresse email" %>
+
+            <% if devise_mapping.confirmable? && resource.pending_reconfirmation? %>
+              <div style="background: rgba(201, 162, 39, 0.15); border: 1px solid rgba(201, 162, 39, 0.4); color: #C9A227; padding: 0.75rem 1rem; margin-bottom: 1.5rem; font-size: 0.9rem;">
+                <i class="fas fa-info-circle me-2"></i>
+                En attente de confirmation : <%= resource.unconfirmed_email %>
+              </div>
+            <% end %>
+
+            <%= f.input :password,
+                        label: "Nouveau mot de passe",
+                        placeholder: "Laissez vide si inchangé",
+                        hint: "Laissez vide si vous ne souhaitez pas le changer",
+                        required: false,
+                        input_html: { autocomplete: "new-password" } %>
+            <%= f.input :password_confirmation,
+                        label: "Confirmer le nouveau mot de passe",
+                        placeholder: "Confirmez le nouveau mot de passe",
+                        required: false,
+                        input_html: { autocomplete: "new-password" } %>
+
+            <hr class="section-divider">
+
+            <%= f.input :current_password,
+                        label: "Mot de passe actuel",
+                        placeholder: "Requis pour sauvegarder",
+                        hint: "Requis pour confirmer vos modifications",
+                        required: true,
+                        input_html: { autocomplete: "current-password" } %>
+          </div>
+
+          <div class="form-actions">
+            <%= f.button :submit, "Mettre à jour" %>
+          </div>
+        <% end %>
+
+        <div class="danger-zone">
+          <h4><i class="fas fa-exclamation-triangle"></i> Zone de danger</h4>
+          <p>La suppression de votre compte est définitive et irréversible.</p>
+          <%= button_to "Supprimer mon compte",
+                        registration_path(resource_name),
+                        data: { confirm: "Êtes-vous sûr ? Cette action est irréversible.", turbo_confirm: "Êtes-vous sûr ? Cette action est irréversible." },
+                        method: :delete,
+                        class: "btn-danger" %>
+        </div>
+
+        <%= link_to root_path, class: "back-link" do %>
+          <i class="fas fa-arrow-left"></i> Retour à l'accueil
+        <% end %>
+      </div>
+    </div>
   </div>
-
-  <div class="form-actions">
-    <%= f.button :submit, "Update" %>
-  </div>
-<% end %>
-
-<h3>Cancel my account</h3>
-
-<div>Unhappy? <%= button_to "Cancel my account", registration_path(resource_name), data: { confirm: "Are you sure?", turbo_confirm: "Are you sure?" }, method: :delete %></div>
-
-<%= link_to "Back", :back %>
+</div>

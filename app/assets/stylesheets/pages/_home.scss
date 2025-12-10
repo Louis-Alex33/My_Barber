@@ -1,1 +1,1095 @@
-// Specific CSS for your home-page
+// Premium Barbershop Home Page Styles
+
+// ===========================================
+// UTILITY CLASSES
+// ===========================================
+
+.text-gold {
+  color: $gold !important;
+}
+
+.section-subtitle {
+  display: inline-block;
+  font-family: $accent-font;
+  font-size: 1.1rem;
+  color: $gold;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  margin-bottom: 1rem;
+  position: relative;
+
+  &::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 2px;
+    background: $gold;
+    margin: 0.75rem auto 0;
+  }
+}
+
+.section-title {
+  font-family: $headers-font;
+  font-size: 3rem;
+  font-weight: 600;
+  color: $navy;
+  line-height: 1.2;
+  margin-bottom: 1.5rem;
+
+  @media (max-width: 768px) {
+    font-size: 2.25rem;
+  }
+}
+
+.section-description {
+  font-size: 1.1rem;
+  color: $gray;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+// ===========================================
+// HERO SECTION
+// ===========================================
+
+.hero {
+  position: relative;
+  height: 100vh;
+  min-height: 700px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: url('https://les-maitres-barbiers-perruquiers.fr/wp-content/uploads/2022/10/WhatsApp-Image-2022-08-30-at-15.45.39.jpeg') center center / cover no-repeat;
+  overflow: hidden;
+
+  .hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(
+      135deg,
+      rgba($navy, 0.95) 0%,
+      rgba($navy, 0.85) 50%,
+      rgba($charcoal, 0.9) 100%
+    );
+  }
+
+  .hero-content {
+    position: relative;
+    z-index: 2;
+    padding: 0 1rem;
+  }
+
+  .hero-subtitle {
+    display: block;
+    font-family: $accent-font;
+    font-size: 1.25rem;
+    color: $gold;
+    text-transform: uppercase;
+    letter-spacing: 5px;
+    margin-bottom: 1.5rem;
+  }
+
+  .hero-title {
+    font-family: $headers-font;
+    font-size: 4.5rem;
+    font-weight: 700;
+    color: $white;
+    line-height: 1.1;
+    margin-bottom: 1.5rem;
+
+    @media (max-width: 768px) {
+      font-size: 2.75rem;
+    }
+  }
+
+  .hero-description {
+    font-size: 1.25rem;
+    color: rgba($white, 0.85);
+    margin-bottom: 2.5rem;
+    line-height: 1.8;
+
+    @media (max-width: 768px) {
+      font-size: 1rem;
+    }
+  }
+
+  .hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+
+    .btn {
+      min-width: 200px;
+    }
+
+    .btn-outline-light {
+      border-width: 2px;
+
+      &:hover {
+        background: $white;
+        color: $navy;
+      }
+    }
+  }
+
+  .hero-scroll {
+    position: absolute;
+    bottom: 2rem;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 2;
+
+    a {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      color: rgba($white, 0.7);
+      text-decoration: none;
+      transition: all 0.3s ease;
+
+      span {
+        font-size: 0.85rem;
+        letter-spacing: 2px;
+        text-transform: uppercase;
+        margin-bottom: 0.5rem;
+      }
+
+      i {
+        animation: bounce 2s infinite;
+      }
+
+      &:hover {
+        color: $gold;
+      }
+    }
+  }
+}
+
+@keyframes bounce {
+  0%, 20%, 50%, 80%, 100% {
+    transform: translateY(0);
+  }
+  40% {
+    transform: translateY(-10px);
+  }
+  60% {
+    transform: translateY(-5px);
+  }
+}
+
+// ===========================================
+// ABOUT SECTION
+// ===========================================
+
+.about-section {
+  padding: 8rem 0;
+  background: $white;
+
+  .about-image-wrapper {
+    position: relative;
+    padding: 2rem;
+
+    @media (max-width: 991px) {
+      margin-bottom: 3rem;
+    }
+  }
+
+  .about-image {
+    position: relative;
+    z-index: 2;
+
+    img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+  }
+
+  .about-image-accent {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: 3px solid $gold;
+    transform: translate(20px, 20px);
+    z-index: 1;
+  }
+
+  .experience-badge {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    background: $gold;
+    color: $navy;
+    padding: 1.5rem 2rem;
+    text-align: center;
+    z-index: 3;
+
+    .number {
+      display: block;
+      font-family: $headers-font;
+      font-size: 3rem;
+      font-weight: 700;
+      line-height: 1;
+    }
+
+    .text {
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+  }
+
+  .about-content {
+    padding-left: 2rem;
+
+    @media (max-width: 991px) {
+      padding-left: 0;
+    }
+  }
+
+  .about-text {
+    font-size: 1.1rem;
+    color: $gray;
+    margin-bottom: 1.5rem;
+    line-height: 1.8;
+  }
+
+  .about-features {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    margin-top: 2rem;
+
+    .feature {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+
+      i {
+        font-size: 1.5rem;
+        color: $gold;
+      }
+
+      span {
+        font-weight: 500;
+        color: $navy;
+      }
+    }
+  }
+}
+
+// ===========================================
+// SERVICES SECTION
+// ===========================================
+
+.services-section {
+  padding: 8rem 0;
+  background: $cream;
+}
+
+.service-card {
+  background: $white;
+  padding: 2.5rem 2rem;
+  text-align: center;
+  height: 100%;
+  position: relative;
+  transition: all 0.4s ease;
+  border-bottom: 3px solid transparent;
+
+  &:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba($navy, 0.1);
+    border-bottom-color: $gold;
+
+    .service-icon {
+      background: $gold;
+      color: $white;
+    }
+  }
+
+  &.featured {
+    background: $navy;
+    color: $white;
+
+    .service-title {
+      color: $white;
+    }
+
+    .service-description {
+      color: rgba($white, 0.8);
+    }
+
+    .service-icon {
+      background: $gold;
+      color: $navy;
+    }
+
+    .service-price span {
+      color: $gold;
+    }
+
+    &:hover {
+      border-bottom-color: $white;
+    }
+  }
+
+  .service-badge {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    background: $gold;
+    color: $navy;
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    padding: 0.25rem 0.75rem;
+    letter-spacing: 1px;
+  }
+
+  .service-icon {
+    width: 80px;
+    height: 80px;
+    margin: 0 auto 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: $cream;
+    border-radius: 50%;
+    transition: all 0.3s ease;
+
+    i {
+      font-size: 2rem;
+      color: $gold;
+    }
+  }
+
+  .service-title {
+    font-family: $headers-font;
+    font-size: 1.5rem;
+    color: $navy;
+    margin-bottom: 1rem;
+  }
+
+  .service-description {
+    font-size: 0.95rem;
+    color: $gray;
+    line-height: 1.7;
+    margin-bottom: 1.5rem;
+  }
+
+  .service-price {
+    font-size: 0.9rem;
+    color: $medium-gray;
+
+    span {
+      font-family: $headers-font;
+      font-size: 1.5rem;
+      font-weight: 600;
+      color: $navy;
+    }
+  }
+}
+
+// ===========================================
+// QUOTE SECTION
+// ===========================================
+
+.quote-section {
+  position: relative;
+  padding: 8rem 0;
+  background: url('https://les-maitres-barbiers-perruquiers.fr/wp-content/uploads/2021/10/PXL_20210518_085944129_4.jpg') center center / cover no-repeat fixed;
+
+  .quote-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba($navy, 0.9);
+  }
+
+  .container {
+    position: relative;
+    z-index: 2;
+  }
+
+  .quote-icon {
+    font-size: 3rem;
+    color: $gold;
+    margin-bottom: 2rem;
+  }
+
+  .quote-text {
+    font-family: $headers-font;
+    font-size: 2.5rem;
+    font-style: italic;
+    color: $white;
+    line-height: 1.4;
+    margin-bottom: 1.5rem;
+
+    @media (max-width: 768px) {
+      font-size: 1.75rem;
+    }
+  }
+
+  .quote-author {
+    font-family: $accent-font;
+    font-size: 1.25rem;
+    color: $gold;
+    font-style: normal;
+    letter-spacing: 2px;
+  }
+}
+
+// ===========================================
+// SALONS SECTION
+// ===========================================
+
+.salons-section {
+  padding: 8rem 0;
+  background: $white;
+
+  .city-title {
+    font-family: $headers-font;
+    font-size: 1.5rem;
+    color: $navy;
+    margin-bottom: 1.5rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 2px solid $cream;
+
+    i {
+      color: $gold;
+    }
+  }
+}
+
+// Interactive Map Styles
+.map-container {
+  background: $cream;
+  overflow: hidden;
+  box-shadow: 0 10px 40px rgba($navy, 0.1);
+
+  .map-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem 2rem;
+    background: $navy;
+
+    h3 {
+      font-family: $headers-font;
+      font-size: 1.25rem;
+      color: $white;
+      margin: 0;
+
+      i {
+        color: $gold;
+      }
+    }
+
+    @media (max-width: 576px) {
+      flex-direction: column;
+      gap: 1rem;
+      text-align: center;
+    }
+  }
+
+  .map-filters {
+    display: flex;
+    gap: 0.5rem;
+
+    .map-filter {
+      background: transparent;
+      border: 1px solid rgba($white, 0.3);
+      color: rgba($white, 0.8);
+      padding: 0.5rem 1.25rem;
+      font-size: 0.85rem;
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+
+      &:hover {
+        border-color: $gold;
+        color: $gold;
+      }
+
+      &.active {
+        background: $gold;
+        border-color: $gold;
+        color: $navy;
+      }
+    }
+  }
+
+  #salons-map {
+    height: 450px;
+    width: 100%;
+
+    @media (max-width: 768px) {
+      height: 350px;
+    }
+  }
+}
+
+// Leaflet Custom Styles
+.leaflet-popup-content-wrapper {
+  border-radius: 0;
+  box-shadow: 0 5px 20px rgba($navy, 0.2);
+}
+
+.leaflet-popup-content {
+  margin: 0;
+  min-width: 200px;
+}
+
+.salon-popup {
+  padding: 1rem;
+
+  h4 {
+    font-family: $headers-font;
+    font-size: 1.1rem;
+    color: $navy;
+    margin: 0 0 0.5rem;
+  }
+
+  p {
+    font-size: 0.85rem;
+    color: $gray;
+    margin: 0 0 1rem;
+
+    i {
+      color: $gold;
+      margin-right: 0.5rem;
+    }
+  }
+
+  .popup-btn {
+    display: inline-block;
+    background: $gold;
+    color: $navy;
+    padding: 0.5rem 1rem;
+    font-size: 0.8rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    text-decoration: none;
+    transition: all 0.3s ease;
+
+    &:hover {
+      background: $navy;
+      color: $white;
+    }
+  }
+}
+
+.leaflet-popup-tip {
+  background: $white;
+}
+
+.salon-card {
+  background: $white;
+  overflow: hidden;
+  box-shadow: 0 5px 20px rgba($navy, 0.08);
+  transition: all 0.4s ease;
+
+  &:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 40px rgba($navy, 0.15);
+
+    .salon-image img {
+      transform: scale(1.1);
+    }
+
+    .salon-link {
+      color: $gold;
+
+      i {
+        transform: translateX(5px);
+      }
+    }
+  }
+
+  .salon-image {
+    height: 200px;
+    overflow: hidden;
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.6s ease;
+    }
+  }
+
+  .salon-info {
+    padding: 1.5rem;
+
+    h4 {
+      font-family: $headers-font;
+      font-size: 1.25rem;
+      color: $navy;
+      margin-bottom: 0.5rem;
+    }
+
+    p {
+      font-size: 0.9rem;
+      color: $gray;
+      margin-bottom: 1rem;
+
+      i {
+        color: $gold;
+      }
+    }
+
+    .salon-link {
+      font-size: 0.85rem;
+      font-weight: 500;
+      color: $navy;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      transition: all 0.3s ease;
+
+      i {
+        transition: transform 0.3s ease;
+      }
+    }
+  }
+}
+
+// ===========================================
+// RESERVATION SECTION
+// ===========================================
+
+.reservation-section {
+  padding: 8rem 0;
+  background: $navy;
+
+  .section-subtitle {
+    &::after {
+      margin: 0.75rem 0 0;
+    }
+  }
+
+  .reservation-text {
+    font-size: 1.1rem;
+    color: rgba($white, 0.8);
+    margin-bottom: 2rem;
+    line-height: 1.8;
+  }
+
+  .reservation-features {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .res-feature {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    color: $white;
+
+    i {
+      color: $gold;
+      font-size: 1.25rem;
+    }
+  }
+}
+
+.reservation-card {
+  background: $white;
+  padding: 2.5rem;
+
+  h3 {
+    font-family: $headers-font;
+    font-size: 1.75rem;
+    color: $navy;
+    margin-bottom: 2rem;
+    text-align: center;
+  }
+
+  .form-label {
+    font-weight: 500;
+    color: $navy;
+    font-size: 0.9rem;
+    margin-bottom: 0.5rem;
+  }
+
+  .form-control,
+  .form-select {
+    border: 2px solid $light-gray;
+    border-radius: 0;
+    padding: 0.75rem 1rem;
+    font-size: 0.95rem;
+    transition: border-color 0.3s ease;
+
+    &:focus {
+      border-color: $gold;
+      box-shadow: none;
+    }
+  }
+
+  .btn-gold {
+    margin-top: 1rem;
+  }
+}
+
+// ===========================================
+// GIFT SECTION
+// ===========================================
+
+.gift-section {
+  padding: 8rem 0;
+  background: $cream;
+
+  .gift-image {
+    position: relative;
+
+    img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    @media (max-width: 991px) {
+      margin-bottom: 3rem;
+    }
+  }
+
+  .gift-text {
+    font-size: 1.1rem;
+    color: $gray;
+    margin-bottom: 2rem;
+    line-height: 1.8;
+  }
+
+  .gift-features {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 2rem;
+
+    li {
+      padding: 0.75rem 0;
+      color: $navy;
+      font-weight: 500;
+      border-bottom: 1px solid rgba($navy, 0.1);
+
+      i {
+        color: $gold;
+      }
+
+      &:last-child {
+        border-bottom: none;
+      }
+    }
+  }
+}
+
+// ===========================================
+// CONTACT SECTION
+// ===========================================
+
+.contact-section {
+  padding: 8rem 0;
+  background: $white;
+}
+
+.contact-card {
+  background: $cream;
+  padding: 2.5rem 2rem;
+  text-align: center;
+  height: 100%;
+  transition: all 0.3s ease;
+
+  &:hover {
+    background: $navy;
+
+    .contact-icon {
+      background: $gold;
+      color: $navy;
+    }
+
+    h4, p {
+      color: $white;
+    }
+
+    .contact-link {
+      color: $gold;
+    }
+  }
+
+  .contact-icon {
+    width: 70px;
+    height: 70px;
+    margin: 0 auto 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: $navy;
+    border-radius: 50%;
+    transition: all 0.3s ease;
+
+    i {
+      font-size: 1.5rem;
+      color: $gold;
+    }
+  }
+
+  h4 {
+    font-family: $headers-font;
+    font-size: 1.25rem;
+    color: $navy;
+    margin-bottom: 0.75rem;
+    transition: color 0.3s ease;
+  }
+
+  p {
+    font-size: 0.9rem;
+    color: $gray;
+    margin-bottom: 1rem;
+    transition: color 0.3s ease;
+  }
+
+  .contact-link {
+    font-weight: 600;
+    color: $navy;
+    text-decoration: none;
+    transition: color 0.3s ease;
+
+    &:hover {
+      color: $gold;
+    }
+  }
+}
+
+// ===========================================
+// FOOTER
+// ===========================================
+
+.site-footer {
+  background: $charcoal;
+
+  .footer-top {
+    padding: 5rem 0 3rem;
+  }
+
+  .footer-brand {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 1.5rem;
+
+    .brand-main {
+      font-family: $headers-font;
+      font-size: 1.5rem;
+      font-weight: 600;
+      color: $white;
+    }
+
+    .brand-sub {
+      font-family: $accent-font;
+      font-size: 0.85rem;
+      color: $gold;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+  }
+
+  .footer-description {
+    font-size: 0.95rem;
+    color: rgba($white, 0.7);
+    line-height: 1.7;
+    margin-bottom: 1.5rem;
+  }
+
+  .footer-social {
+    display: flex;
+    gap: 1rem;
+
+    .social-link {
+      width: 40px;
+      height: 40px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: rgba($white, 0.1);
+      color: $white;
+      text-decoration: none;
+      transition: all 0.3s ease;
+
+      &:hover {
+        background: $gold;
+        color: $navy;
+      }
+    }
+  }
+
+  .footer-title {
+    font-family: $headers-font;
+    font-size: 1.1rem;
+    color: $white;
+    margin-bottom: 1.5rem;
+    position: relative;
+    padding-bottom: 0.75rem;
+
+    &::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 30px;
+      height: 2px;
+      background: $gold;
+    }
+  }
+
+  .footer-links {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+
+    li {
+      margin-bottom: 0.75rem;
+    }
+
+    a {
+      color: rgba($white, 0.7);
+      text-decoration: none;
+      font-size: 0.9rem;
+      transition: all 0.3s ease;
+
+      &:hover {
+        color: $gold;
+        padding-left: 5px;
+      }
+    }
+  }
+
+  .footer-bottom {
+    padding: 1.5rem 0;
+    border-top: 1px solid rgba($white, 0.1);
+
+    .copyright {
+      font-size: 0.85rem;
+      color: rgba($white, 0.6);
+      margin: 0;
+    }
+
+    .footer-credit {
+      font-size: 0.85rem;
+      color: rgba($white, 0.6);
+      margin: 0;
+
+      i {
+        color: $gold;
+      }
+    }
+
+    .footer-legal {
+      font-size: 0.85rem;
+      color: rgba($white, 0.6);
+      margin: 0;
+
+      a {
+        color: rgba($white, 0.6);
+        text-decoration: none;
+        transition: color 0.3s ease;
+
+        &:hover {
+          color: $gold;
+        }
+      }
+    }
+  }
+}
+
+// ===========================================
+// BUTTONS
+// ===========================================
+
+.btn-gold {
+  background: $gold;
+  color: $navy;
+  border: 2px solid $gold;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  padding: 0.75rem 2rem;
+  transition: all 0.3s ease;
+
+  &:hover {
+    background: transparent;
+    color: $gold;
+    border-color: $gold;
+  }
+}
+
+.btn-dark {
+  background: $navy;
+  color: $white;
+  border: 2px solid $navy;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  padding: 0.75rem 2rem;
+  transition: all 0.3s ease;
+
+  &:hover {
+    background: $gold;
+    color: $navy;
+    border-color: $gold;
+  }
+}
+
+// ===========================================
+// RESPONSIVE ADJUSTMENTS
+// ===========================================
+
+@media (max-width: 991px) {
+  .hero {
+    min-height: 600px;
+  }
+
+  .section-subtitle::after {
+    margin: 0.75rem auto 0;
+  }
+
+  .about-section,
+  .services-section,
+  .quote-section,
+  .salons-section,
+  .reservation-section,
+  .gift-section,
+  .contact-section {
+    padding: 5rem 0;
+  }
+
+  .section-title {
+    text-align: center;
+  }
+
+  .about-content,
+  .gift-section .col-lg-6 {
+    text-align: center;
+
+    .about-features {
+      justify-content: center;
+    }
+  }
+
+  .reservation-section {
+    text-align: center;
+
+    .reservation-features {
+      align-items: center;
+    }
+  }
+}

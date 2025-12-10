@@ -1,0 +1,114 @@
+<!-- Page Header -->
+<section class="page-header">
+  <div class="container">
+    <p class="page-subtitle">Carrières</p>
+    <h1 class="page-title">Rejoignez <span class="text-gold">l'équipe</span></h1>
+    <nav aria-label="breadcrumb">
+      <ol class="breadcrumb">
+        <li class="breadcrumb-item"><%= link_to "Accueil", root_path %></li>
+        <li class="breadcrumb-item active" aria-current="page">Recrutement</li>
+      </ol>
+    </nav>
+  </div>
+</section>
+
+<!-- Page Content -->
+<section class="page-content">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-8 mx-auto">
+        <div class="content-section">
+          <h2 class="section-title">Travailler avec nous</h2>
+          <p>
+            Les Maîtres Barbiers Perruquiers sont toujours à la recherche de talents passionnés pour rejoindre notre équipe. Nous offrons un environnement de travail stimulant, une formation continue et des perspectives d'évolution.
+          </p>
+          <p>
+            Que vous soyez barbier confirmé ou jeune diplômé, nous avons des opportunités dans tous nos salons à Paris et Marseille.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="row mt-5">
+      <div class="col-lg-10 mx-auto">
+        <h2 class="section-title">Nos offres d'emploi</h2>
+
+        <div class="job-card">
+          <h3 class="job-title">Barbier Confirmé</h3>
+          <p class="job-location"><i class="fas fa-map-marker-alt"></i>Paris - Plusieurs salons</p>
+          <p class="job-description">
+            Nous recherchons un barbier confirmé avec minimum 3 ans d'expérience pour intégrer l'un de nos salons parisiens. Vous maîtrisez les techniques de coupe, de taille de barbe et avez le sens du service client.
+          </p>
+          <div class="job-tags">
+            <span class="tag">CDI</span>
+            <span class="tag">Temps plein</span>
+            <span class="tag">3+ ans d'expérience</span>
+          </div>
+          <%= link_to contact_path, class: "btn btn-gold" do %>
+            Postuler <i class="fas fa-arrow-right ms-2"></i>
+          <% end %>
+        </div>
+
+        <div class="job-card">
+          <h3 class="job-title">Barbier Junior</h3>
+          <p class="job-location"><i class="fas fa-map-marker-alt"></i>Paris & Marseille</p>
+          <p class="job-description">
+            Vous êtes jeune diplômé ou avez une première expérience ? Rejoignez notre équipe et bénéficiez d'une formation continue pour développer vos compétences.
+          </p>
+          <div class="job-tags">
+            <span class="tag">CDI</span>
+            <span class="tag">Temps plein</span>
+            <span class="tag">Débutant accepté</span>
+          </div>
+          <%= link_to contact_path, class: "btn btn-gold" do %>
+            Postuler <i class="fas fa-arrow-right ms-2"></i>
+          <% end %>
+        </div>
+
+        <div class="job-card">
+          <h3 class="job-title">Responsable de Salon</h3>
+          <p class="job-location"><i class="fas fa-map-marker-alt"></i>Paris - Nouveau salon</p>
+          <p class="job-description">
+            Nous ouvrons un nouveau salon et recherchons un responsable pour gérer l'équipe et assurer la qualité de service. Expérience en management requise.
+          </p>
+          <div class="job-tags">
+            <span class="tag">CDI</span>
+            <span class="tag">Temps plein</span>
+            <span class="tag">5+ ans d'expérience</span>
+            <span class="tag">Management</span>
+          </div>
+          <%= link_to contact_path, class: "btn btn-gold" do %>
+            Postuler <i class="fas fa-arrow-right ms-2"></i>
+          <% end %>
+        </div>
+      </div>
+    </div>
+
+    <div class="row mt-5">
+      <div class="col-lg-8 mx-auto">
+        <div class="content-section">
+          <h2 class="section-title">Nos avantages</h2>
+          <ul>
+            <li>Salaire attractif + pourboires</li>
+            <li>Mutuelle d'entreprise</li>
+            <li>Formation continue gratuite</li>
+            <li>Produits professionnels fournis</li>
+            <li>Ambiance de travail conviviale</li>
+            <li>Perspectives d'évolution (responsable, formateur, franchisé)</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA Section -->
+<section class="cta-section">
+  <div class="container">
+    <h3>Candidature spontanée</h3>
+    <p>Aucune offre ne correspond à votre profil ? Envoyez-nous votre CV !</p>
+    <%= link_to contact_path, class: "btn btn-gold btn-lg" do %>
+      <i class="fas fa-paper-plane me-2"></i>Envoyer ma candidature
+    <% end %>
+  </div>
+</section>

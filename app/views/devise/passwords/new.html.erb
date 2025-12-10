@@ -1,18 +1,52 @@
-<h2>Forgot your password?</h2>
+<div class="devise-container">
+  <div class="devise-card">
+    <%= link_to root_path, class: "devise-logo" do %>
+      <span class="brand-main">Les Maîtres</span>
+      <span class="brand-sub">Barbiers Perruquiers</span>
+    <% end %>
 
-<%= simple_form_for(resource, as: resource_name, url: password_path(resource_name), html: { method: :post }) do |f| %>
-  <%= f.error_notification %>
+    <div class="devise-header">
+      <span class="devise-subtitle">Récupération</span>
+      <h1 class="devise-title">Mot de passe <span>oublié ?</span></h1>
+    </div>
 
-  <div class="form-inputs">
-    <%= f.input :email,
-                required: true,
-                autofocus: true,
-                input_html: { autocomplete: "email" } %>
+    <div class="devise-form-card">
+      <div class="devise-form">
+        <%= simple_form_for(resource, as: resource_name, url: password_path(resource_name), html: { method: :post }) do |f| %>
+          <%= f.error_notification %>
+
+          <div class="form-inputs">
+            <%= f.input :email,
+                        required: true,
+                        autofocus: true,
+                        label: "Adresse email",
+                        placeholder: "votre@email.com",
+                        input_html: { autocomplete: "email" } %>
+          </div>
+
+          <div class="form-actions">
+            <%= f.button :submit, "Envoyer les instructions" %>
+          </div>
+        <% end %>
+
+        <div class="devise-footer">
+          <div class="devise-links">
+            <%= link_to new_session_path(resource_name), class: "primary-link" do %>
+              <i class="fas fa-arrow-left"></i> Retour à la connexion
+            <% end %>
+          </div>
+
+          <div class="divider">ou</div>
+
+          <div class="devise-links">
+            <%- if devise_mapping.registerable? %>
+              <%= link_to new_registration_path(resource_name) do %>
+                <i class="fas fa-user-plus"></i> Créer un compte
+              <% end %>
+            <% end %>
+          </div>
+        </div>
+      </div>
+    </div>
   </div>
-
-  <div class="form-actions">
-    <%= f.button :submit, "Send me reset password instructions" %>
-  </div>
-<% end %>
-
-<%= render "devise/shared/links" %>
+</div>

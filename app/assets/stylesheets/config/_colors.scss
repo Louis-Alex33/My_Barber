@@ -1,10 +1,30 @@
-// Define variables for your color scheme
+// Premium Barbershop Color Palette
+// Inspired by classic barbershops with a modern twist
 
-// For example:
-$red: #FD1015;
-$blue: #0D6EFD;
-$yellow: #FFC65A;
-$orange: #E67E22;
-$green: #1EDD88;
-$gray: #0E0000;
+// Primary colors - Deep sophisticated tones
+$navy: #0A1628;
+$navy-light: #1A2D4A;
+$charcoal: #1C1C1C;
+$dark-gray: #2D2D2D;
+
+// Accent colors - Warm gold and copper tones
+$gold: #C9A227;
+$gold-light: #D4B84A;
+$copper: #B87333;
+$cream: #F5F0E8;
+
+// Supporting colors
+$white: #FFFFFF;
+$off-white: #FAFAFA;
 $light-gray: #F4F4F4;
+$medium-gray: #9A9A9A;
+$gray: #6B6B6B;
+
+// Status colors
+$red: #DC3545;
+$green: #28A745;
+$blue: #0D6EFD;
+
+// Legacy aliases for Bootstrap compatibility
+$yellow: $gold;
+$orange: $copper;

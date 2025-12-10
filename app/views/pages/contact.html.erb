@@ -1,0 +1,221 @@
+<!-- Page Header -->
+<section class="page-header">
+  <div class="container">
+    <p class="page-subtitle">Contactez-nous</p>
+    <h1 class="page-title">Restons en <span class="text-gold">contact</span></h1>
+    <nav aria-label="breadcrumb">
+      <ol class="breadcrumb">
+        <li class="breadcrumb-item"><%= link_to "Accueil", root_path %></li>
+        <li class="breadcrumb-item active" aria-current="page">Contact</li>
+      </ol>
+    </nav>
+  </div>
+</section>
+
+<!-- Page Content -->
+<section class="page-content">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-6 mb-5 mb-lg-0">
+        <div class="content-section">
+          <h2 class="section-title">Envoyez-nous un message</h2>
+          <p>
+            Vous avez une question, une suggestion ou souhaitez nous contacter pour un projet particulier ? Remplissez le formulaire ci-dessous et nous vous répondrons dans les plus brefs délais.
+          </p>
+        </div>
+
+        <div class="contact-form">
+          <%= form_with url: "#", method: :post, local: true do |f| %>
+            <div class="row">
+              <div class="col-md-6 mb-3">
+                <label class="form-label">Prénom *</label>
+                <input type="text" class="form-control" name="first_name" required>
+              </div>
+              <div class="col-md-6 mb-3">
+                <label class="form-label">Nom *</label>
+                <input type="text" class="form-control" name="last_name" required>
+              </div>
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Email *</label>
+              <input type="email" class="form-control" name="email" required>
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Téléphone</label>
+              <input type="tel" class="form-control" name="phone">
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Sujet *</label>
+              <select class="form-select" name="subject" required>
+                <option value="">Choisissez un sujet</option>
+                <option value="reservation">Réservation</option>
+                <option value="information">Demande d'information</option>
+                <option value="reclamation">Réclamation</option>
+                <option value="partenariat">Partenariat</option>
+                <option value="autre">Autre</option>
+              </select>
+            </div>
+            <div class="mb-4">
+              <label class="form-label">Message *</label>
+              <textarea class="form-control" name="message" rows="5" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-gold btn-lg w-100">
+              <i class="fas fa-paper-plane me-2"></i>Envoyer le message
+            </button>
+          <% end %>
+        </div>
+      </div>
+
+      <div class="col-lg-6">
+        <div class="content-section">
+          <h2 class="section-title">Nos coordonnées</h2>
+          <p>
+            Vous pouvez également nous contacter directement par téléphone ou email, ou nous rendre visite dans l'un de nos salons.
+          </p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-12">
+            <div class="feature-card">
+              <div class="feature-icon">
+                <i class="fas fa-envelope"></i>
+              </div>
+              <h4>Email</h4>
+              <p>contact@les-maitres-barbiers-perruquiers.fr</p>
+            </div>
+          </div>
+
+          <div class="col-12">
+            <div class="feature-card">
+              <div class="feature-icon">
+                <i class="fas fa-phone"></i>
+              </div>
+              <h4>Téléphone</h4>
+              <p>+33 1 XX XX XX XX</p>
+            </div>
+          </div>
+
+          <div class="col-12">
+            <div class="feature-card">
+              <div class="feature-icon">
+                <i class="fab fa-whatsapp"></i>
+              </div>
+              <h4>WhatsApp</h4>
+              <p>Rejoignez notre groupe pour les dernières actualités</p>
+              <a href="https://chat.whatsapp.com/CTgMTduBLIlJOqW37mmL78" target="_blank" class="btn btn-gold btn-sm mt-2">
+                <i class="fab fa-whatsapp me-2"></i>Rejoindre le groupe
+              </a>
+            </div>
+          </div>
+
+          <div class="col-12">
+            <div class="feature-card">
+              <div class="feature-icon">
+                <i class="fas fa-clock"></i>
+              </div>
+              <h4>Horaires d'ouverture</h4>
+              <p>
+                Lundi - Samedi : 10h00 - 20h00<br>
+                Dimanche : Fermé
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="mt-4">
+          <h5 class="mb-3" style="color: #0A1628; font-weight: 600;">Suivez-nous</h5>
+          <div class="d-flex gap-3">
+            <a href="https://www.instagram.com/les_maitres_barbiers_perruquiers/" target="_blank" class="btn btn-outline-dark btn-lg">
+              <i class="fab fa-instagram"></i>
+            </a>
+            <a href="https://www.facebook.com/lesmbp/" target="_blank" class="btn btn-outline-dark btn-lg">
+              <i class="fab fa-facebook-f"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Map Section -->
+<section class="page-content" style="background: #F5F5F0; padding: 4rem 0;">
+  <div class="container">
+    <h2 class="section-title text-center mb-5" style="display: block;">
+      Nos salons
+      <span style="display: block; width: 60px; height: 3px; background: #C9A227; margin: 1rem auto 0;"></span>
+    </h2>
+    <div class="row">
+      <div class="col-md-6 col-lg-4 mb-4">
+        <div class="feature-card h-100">
+          <h4>Paris - Batignolles</h4>
+          <p class="mb-2"><i class="fas fa-map-marker-alt me-2" style="color: #C9A227;"></i>4 Rue des Batignolles, 75017</p>
+          <p class="mb-0"><i class="fas fa-phone me-2" style="color: #C9A227;"></i>01 XX XX XX XX</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4 mb-4">
+        <div class="feature-card h-100">
+          <h4>Paris - Monceau</h4>
+          <p class="mb-2"><i class="fas fa-map-marker-alt me-2" style="color: #C9A227;"></i>67 Rue de Monceau, 75008</p>
+          <p class="mb-0"><i class="fas fa-phone me-2" style="color: #C9A227;"></i>01 XX XX XX XX</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4 mb-4">
+        <div class="feature-card h-100">
+          <h4>Paris - Palais Royal</h4>
+          <p class="mb-2"><i class="fas fa-map-marker-alt me-2" style="color: #C9A227;"></i>176 Rue Saint-Honoré, 75001</p>
+          <p class="mb-0"><i class="fas fa-phone me-2" style="color: #C9A227;"></i>01 XX XX XX XX</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4 mb-4">
+        <div class="feature-card h-100">
+          <h4>Paris - Ternes</h4>
+          <p class="mb-2"><i class="fas fa-map-marker-alt me-2" style="color: #C9A227;"></i>41 Rue des Acacias, 75017</p>
+          <p class="mb-0"><i class="fas fa-phone me-2" style="color: #C9A227;"></i>01 XX XX XX XX</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4 mb-4">
+        <div class="feature-card h-100">
+          <h4>Paris - Gambetta</h4>
+          <p class="mb-2"><i class="fas fa-map-marker-alt me-2" style="color: #C9A227;"></i>135 Avenue Gambetta, 75020</p>
+          <p class="mb-0"><i class="fas fa-phone me-2" style="color: #C9A227;"></i>01 XX XX XX XX</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4 mb-4">
+        <div class="feature-card h-100">
+          <h4>Paris - Bergère</h4>
+          <p class="mb-2"><i class="fas fa-map-marker-alt me-2" style="color: #C9A227;"></i>12 Rue Bergère, 75009</p>
+          <p class="mb-0"><i class="fas fa-phone me-2" style="color: #C9A227;"></i>01 XX XX XX XX</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4 mb-4">
+        <div class="feature-card h-100">
+          <h4>Paris - Séché</h4>
+          <p class="mb-2"><i class="fas fa-map-marker-alt me-2" style="color: #C9A227;"></i>5 Rue Séché, 75014</p>
+          <p class="mb-0"><i class="fas fa-phone me-2" style="color: #C9A227;"></i>01 XX XX XX XX</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4 mb-4">
+        <div class="feature-card h-100">
+          <h4>Marseille - Vieux Port</h4>
+          <p class="mb-2"><i class="fas fa-map-marker-alt me-2" style="color: #C9A227;"></i>45 Quai du Port, 13002</p>
+          <p class="mb-0"><i class="fas fa-phone me-2" style="color: #C9A227;"></i>04 XX XX XX XX</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4 mb-4">
+        <div class="feature-card h-100">
+          <h4>Marseille - Castellane</h4>
+          <p class="mb-2"><i class="fas fa-map-marker-alt me-2" style="color: #C9A227;"></i>Place Castellane, 13006</p>
+          <p class="mb-0"><i class="fas fa-phone me-2" style="color: #C9A227;"></i>04 XX XX XX XX</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4 mb-4">
+        <div class="feature-card h-100">
+          <h4>Marseille - Prado</h4>
+          <p class="mb-2"><i class="fas fa-map-marker-alt me-2" style="color: #C9A227;"></i>Avenue du Prado, 13008</p>
+          <p class="mb-0"><i class="fas fa-phone me-2" style="color: #C9A227;"></i>04 XX XX XX XX</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

@@ -1,27 +1,50 @@
-<h2>Change your password</h2>
+<div class="devise-container">
+  <div class="devise-card">
+    <%= link_to root_path, class: "devise-logo" do %>
+      <span class="brand-main">Les Maîtres</span>
+      <span class="brand-sub">Barbiers Perruquiers</span>
+    <% end %>
 
-<%= simple_form_for(resource, as: resource_name, url: password_path(resource_name), html: { method: :put }) do |f| %>
-  <%= f.error_notification %>
+    <div class="devise-header">
+      <span class="devise-subtitle">Sécurité</span>
+      <h1 class="devise-title">Nouveau <span>mot de passe</span></h1>
+    </div>
 
-  <%= f.input :reset_password_token, as: :hidden %>
-  <%= f.full_error :reset_password_token %>
+    <div class="devise-form-card">
+      <div class="devise-form">
+        <%= simple_form_for(resource, as: resource_name, url: password_path(resource_name), html: { method: :put }) do |f| %>
+          <%= f.error_notification %>
+          <%= f.input :reset_password_token, as: :hidden %>
+          <%= f.full_error :reset_password_token %>
 
-  <div class="form-inputs">
-    <%= f.input :password,
-                label: "New password",
-                required: true,
-                autofocus: true,
-                hint: ("#{@minimum_password_length} characters minimum" if @minimum_password_length),
-                input_html: { autocomplete: "new-password" } %>
-    <%= f.input :password_confirmation,
-                label: "Confirm your new password",
-                required: true,
-                input_html: { autocomplete: "new-password" } %>
+          <div class="form-inputs">
+            <%= f.input :password,
+                        label: "Nouveau mot de passe",
+                        required: true,
+                        autofocus: true,
+                        placeholder: "Minimum 6 caractères",
+                        hint: ("#{@minimum_password_length} caractères minimum" if @minimum_password_length),
+                        input_html: { autocomplete: "new-password" } %>
+            <%= f.input :password_confirmation,
+                        label: "Confirmer le mot de passe",
+                        required: true,
+                        placeholder: "Confirmez votre mot de passe",
+                        input_html: { autocomplete: "new-password" } %>
+          </div>
+
+          <div class="form-actions">
+            <%= f.button :submit, "Changer mon mot de passe" %>
+          </div>
+        <% end %>
+
+        <div class="devise-footer">
+          <div class="devise-links">
+            <%= link_to new_session_path(resource_name), class: "primary-link" do %>
+              <i class="fas fa-sign-in-alt"></i> Retour à la connexion
+            <% end %>
+          </div>
+        </div>
+      </div>
+    </div>
   </div>
-
-  <div class="form-actions">
-    <%= f.button :submit, "Change my password" %>
-  </div>
-<% end %>
-
-<%= render "devise/shared/links" %>
+</div>

@@ -1,2 +1,661 @@
-<h1>Pages#home</h1>
-<p>Find me in app/views/pages/home.html.erb</p>
+<!-- Hero Section -->
+<section class="hero" id="hero">
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-lg-10 text-center">
+          <span class="hero-subtitle" data-aos="fade-up">Bienvenue chez</span>
+          <h1 class="hero-title" data-aos="fade-up" data-aos-delay="100">
+            Les Maîtres<br>
+            <span class="text-gold">Barbiers Perruquiers</span>
+          </h1>
+          <p class="hero-description" data-aos="fade-up" data-aos-delay="200">
+            L'art du barbier traditionnel sublimé par l'excellence moderne.<br>
+            Serviettes chaudes, huiles aromatiques, jazz & ambiance raffinée.
+          </p>
+          <div class="hero-actions" data-aos="fade-up" data-aos-delay="300">
+            <a href="#reservation" class="btn btn-gold btn-lg me-3">
+              <i class="fas fa-calendar-alt me-2"></i>Réserver maintenant
+            </a>
+            <a href="#services" class="btn btn-outline-light btn-lg">
+              Découvrir nos services
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="hero-scroll">
+    <a href="#about">
+      <span>Découvrir</span>
+      <i class="fas fa-chevron-down"></i>
+    </a>
+  </div>
+</section>
+
+<!-- About Section -->
+<section class="about-section" id="about">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-lg-6" data-aos="fade-right">
+        <div class="about-image-wrapper">
+          <div class="about-image">
+            <img src="https://les-maitres-barbiers-perruquiers.fr/wp-content/uploads/2022/10/e094b989-07eb-4334-b557-db0cef259b23.jpg" alt="Barbier traditionnel">
+          </div>
+          <div class="about-image-accent"></div>
+          <div class="experience-badge">
+            <span class="number">10</span>
+            <span class="text">Salons<br>en France</span>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-6" data-aos="fade-left">
+        <div class="about-content">
+          <span class="section-subtitle">Notre Histoire</span>
+          <h2 class="section-title">L'Excellence du<br><span class="text-gold">Savoir-Faire</span></h2>
+          <p class="about-text">
+            Depuis notre création, nous perpétuons l'art ancestral du barbier avec passion et excellence.
+            Nos maîtres barbiers vous accueillent dans des salons chaleureux et élégants, où chaque détail
+            a été pensé pour votre confort.
+          </p>
+          <p class="about-text">
+            Serviettes chaudes, huiles aromatiques, musique jazz, rhum de qualité et café importé...
+            Nous créons une expérience unique qui transcende le simple service de coiffure.
+          </p>
+          <div class="about-features">
+            <div class="feature">
+              <i class="fas fa-award"></i>
+              <span>Barbiers Certifiés</span>
+            </div>
+            <div class="feature">
+              <i class="fas fa-gem"></i>
+              <span>Produits Premium</span>
+            </div>
+            <div class="feature">
+              <i class="fas fa-heart"></i>
+              <span>Service Personnalisé</span>
+            </div>
+          </div>
+          <a href="#salons" class="btn btn-dark btn-lg mt-4">
+            Découvrir nos salons <i class="fas fa-arrow-right ms-2"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Services Section -->
+<section class="services-section" id="services">
+  <div class="container">
+    <div class="row justify-content-center mb-5">
+      <div class="col-lg-8 text-center">
+        <span class="section-subtitle" data-aos="fade-up">Nos Prestations</span>
+        <h2 class="section-title" data-aos="fade-up" data-aos-delay="100">
+          Des Services<br><span class="text-gold">d'Exception</span>
+        </h2>
+        <p class="section-description" data-aos="fade-up" data-aos-delay="200">
+          Découvrez notre gamme complète de soins capillaires et de barbe,
+          réalisés par nos maîtres barbiers avec des produits de première qualité.
+        </p>
+      </div>
+    </div>
+
+    <div class="row g-4">
+      <!-- Service 1 -->
+      <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+        <div class="service-card">
+          <div class="service-icon">
+            <i class="fas fa-cut"></i>
+          </div>
+          <h3 class="service-title">Coupe Homme</h3>
+          <p class="service-description">
+            Une coupe sur-mesure adaptée à votre style et à la morphologie de votre visage,
+            suivie d'un coiffage professionnel.
+          </p>
+          <div class="service-price">À partir de <span>35€</span></div>
+        </div>
+      </div>
+
+      <!-- Service 2 -->
+      <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+        <div class="service-card featured">
+          <div class="service-badge">Populaire</div>
+          <div class="service-icon">
+            <i class="fas fa-user-tie"></i>
+          </div>
+          <h3 class="service-title">Coupe & Barbe</h3>
+          <p class="service-description">
+            Notre prestation signature : coupe de cheveux et taille de barbe complète
+            avec serviette chaude et huiles essentielles.
+          </p>
+          <div class="service-price">À partir de <span>55€</span></div>
+        </div>
+      </div>
+
+      <!-- Service 3 -->
+      <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+        <div class="service-card">
+          <div class="service-icon">
+            <i class="fas fa-spa"></i>
+          </div>
+          <h3 class="service-title">Taille de Barbe</h3>
+          <p class="service-description">
+            Sculptage et entretien de votre barbe avec des soins adaptés :
+            serviette chaude, huile et baume traditionnel.
+          </p>
+          <div class="service-price">À partir de <span>25€</span></div>
+        </div>
+      </div>
+
+      <!-- Service 4 -->
+      <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="400">
+        <div class="service-card">
+          <div class="service-icon">
+            <i class="fas fa-magic"></i>
+          </div>
+          <h3 class="service-title">Rasage Traditionnel</h3>
+          <p class="service-description">
+            L'expérience ultime du rasage au coupe-chou, avec préparation complète
+            et soins après-rasage premium.
+          </p>
+          <div class="service-price">À partir de <span>40€</span></div>
+        </div>
+      </div>
+
+      <!-- Service 5 -->
+      <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="500">
+        <div class="service-card">
+          <div class="service-icon">
+            <i class="fas fa-child"></i>
+          </div>
+          <h3 class="service-title">Coupe Enfant</h3>
+          <p class="service-description">
+            Une coupe adaptée pour les plus jeunes, réalisée dans une ambiance
+            détendue et bienveillante.
+          </p>
+          <div class="service-price">À partir de <span>20€</span></div>
+        </div>
+      </div>
+
+      <!-- Service 6 -->
+      <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="600">
+        <div class="service-card">
+          <div class="service-icon">
+            <i class="fas fa-crown"></i>
+          </div>
+          <h3 class="service-title">Forfait Prestige</h3>
+          <p class="service-description">
+            L'expérience complète : coupe, barbe, rasage des contours, soins du visage
+            et massage crânien relaxant.
+          </p>
+          <div class="service-price">À partir de <span>85€</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Parallax Quote Section -->
+<section class="quote-section">
+  <div class="quote-overlay"></div>
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-lg-8 text-center">
+        <i class="fas fa-quote-left quote-icon" data-aos="fade-up"></i>
+        <blockquote class="quote-text" data-aos="fade-up" data-aos-delay="100">
+          "Le style est une manière simple de dire des choses compliquées."
+        </blockquote>
+        <cite class="quote-author" data-aos="fade-up" data-aos-delay="200">— Jean Cocteau</cite>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Salons Section -->
+<section class="salons-section" id="salons">
+  <div class="container">
+    <div class="row justify-content-center mb-5">
+      <div class="col-lg-8 text-center">
+        <span class="section-subtitle" data-aos="fade-up">Nos Établissements</span>
+        <h2 class="section-title" data-aos="fade-up" data-aos-delay="100">
+          10 Salons<br><span class="text-gold">à votre service</span>
+        </h2>
+        <p class="section-description" data-aos="fade-up" data-aos-delay="200">
+          Retrouvez-nous dans nos 9 salons parisiens et notre établissement marseillais.
+          Chaque salon reflète notre engagement pour l'excellence.
+        </p>
+      </div>
+    </div>
+
+    <!-- Interactive Map -->
+    <div class="row mb-5">
+      <div class="col-12" data-aos="fade-up">
+        <div class="map-container">
+          <div class="map-header">
+            <h3><i class="fas fa-map-marked-alt me-2"></i>Trouvez votre salon</h3>
+            <div class="map-filters">
+              <button class="map-filter active" data-city="all">Tous</button>
+              <button class="map-filter" data-city="paris">Paris</button>
+              <button class="map-filter" data-city="marseille">Marseille</button>
+            </div>
+          </div>
+          <div id="salons-map" style="height: 450px; width: 100%; min-height: 450px; background: #eee; position: relative; z-index: 1;"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Salons List -->
+    <div class="row g-4">
+      <!-- Paris Salons -->
+      <div class="col-12" data-aos="fade-up">
+        <h3 class="city-title"><i class="fas fa-map-marker-alt me-2"></i>Paris</h3>
+      </div>
+
+      <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+        <div class="salon-card" data-salon="apennins" data-lat="48.8924" data-lng="2.3108">
+          <div class="salon-image">
+            <img src="https://les-maitres-barbiers-perruquiers.fr/wp-content/uploads/2016/05/3.jpg" alt="Salon Apennins">
+          </div>
+          <div class="salon-info">
+            <h4>Apennins</h4>
+            <p><i class="fas fa-map-pin me-2"></i>75017 Paris</p>
+            <a href="#" class="salon-link" data-focus="apennins">Voir sur la carte <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="150">
+        <div class="salon-card" data-salon="coetlogon" data-lat="48.8494" data-lng="2.3265">
+          <div class="salon-image">
+            <img src="https://les-maitres-barbiers-perruquiers.fr/wp-content/uploads/2016/05/9.jpg" alt="Salon Coëtlogon">
+          </div>
+          <div class="salon-info">
+            <h4>Coëtlogon</h4>
+            <p><i class="fas fa-map-pin me-2"></i>75006 Paris</p>
+            <a href="#" class="salon-link" data-focus="coetlogon">Voir sur la carte <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+        <div class="salon-card" data-salon="folie" data-lat="48.8566" data-lng="2.3802">
+          <div class="salon-image">
+            <img src="https://les-maitres-barbiers-perruquiers.fr/wp-content/uploads/2016/05/4.jpg" alt="Salon Folie">
+          </div>
+          <div class="salon-info">
+            <h4>Folie</h4>
+            <p><i class="fas fa-map-pin me-2"></i>75011 Paris</p>
+            <a href="#" class="salon-link" data-focus="folie">Voir sur la carte <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="250">
+        <div class="salon-card" data-salon="trudaine" data-lat="48.8817" data-lng="2.3472">
+          <div class="salon-image">
+            <img src="https://les-maitres-barbiers-perruquiers.fr/wp-content/uploads/2016/05/2.jpg" alt="Salon Trudaine">
+          </div>
+          <div class="salon-info">
+            <h4>Trudaine</h4>
+            <p><i class="fas fa-map-pin me-2"></i>75009 Paris</p>
+            <a href="#" class="salon-link" data-focus="trudaine">Voir sur la carte <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+        <div class="salon-card" data-salon="seche" data-lat="48.8421" data-lng="2.2967">
+          <div class="salon-image">
+            <img src="https://les-maitres-barbiers-perruquiers.fr/wp-content/uploads/2016/05/8.jpg" alt="Salon Séché">
+          </div>
+          <div class="salon-info">
+            <h4>Séché</h4>
+            <p><i class="fas fa-map-pin me-2"></i>75015 Paris</p>
+            <a href="#" class="salon-link" data-focus="seche">Voir sur la carte <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="350">
+        <div class="salon-card" data-salon="gambetta" data-lat="48.8651" data-lng="2.3985">
+          <div class="salon-image">
+            <img src="https://les-maitres-barbiers-perruquiers.fr/wp-content/uploads/2016/05/5.jpg" alt="Salon Gambetta">
+          </div>
+          <div class="salon-info">
+            <h4>Gambetta</h4>
+            <p><i class="fas fa-map-pin me-2"></i>75020 Paris</p>
+            <a href="#" class="salon-link" data-focus="gambetta">Voir sur la carte <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="400">
+        <div class="salon-card" data-salon="turenne" data-lat="48.8631" data-lng="2.3636">
+          <div class="salon-image">
+            <img src="https://les-maitres-barbiers-perruquiers.fr/wp-content/uploads/2016/05/6.jpg" alt="Salon Turenne">
+          </div>
+          <div class="salon-info">
+            <h4>Turenne</h4>
+            <p><i class="fas fa-map-pin me-2"></i>75003 Paris</p>
+            <a href="#" class="salon-link" data-focus="turenne">Voir sur la carte <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="450">
+        <div class="salon-card" data-salon="bergere" data-lat="48.8738" data-lng="2.3442">
+          <div class="salon-image">
+            <img src="https://les-maitres-barbiers-perruquiers.fr/wp-content/uploads/2016/05/7.jpg" alt="Salon Bergère">
+          </div>
+          <div class="salon-info">
+            <h4>Bergère</h4>
+            <p><i class="fas fa-map-pin me-2"></i>75009 Paris</p>
+            <a href="#" class="salon-link" data-focus="bergere">Voir sur la carte <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="500">
+        <div class="salon-card" data-salon="longchamp" data-lat="48.8637" data-lng="2.2769">
+          <div class="salon-image">
+            <img src="https://les-maitres-barbiers-perruquiers.fr/wp-content/uploads/2016/05/10.jpg" alt="Salon Longchamp">
+          </div>
+          <div class="salon-info">
+            <h4>Longchamp</h4>
+            <p><i class="fas fa-map-pin me-2"></i>75016 Paris</p>
+            <a href="#" class="salon-link" data-focus="longchamp">Voir sur la carte <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Marseille Salon -->
+      <div class="col-12 mt-5" data-aos="fade-up">
+        <h3 class="city-title"><i class="fas fa-map-marker-alt me-2"></i>Marseille</h3>
+      </div>
+
+      <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+        <div class="salon-card" data-salon="saint-catherine" data-lat="43.2867" data-lng="5.3625">
+          <div class="salon-image">
+            <img src="https://les-maitres-barbiers-perruquiers.fr/wp-content/uploads/2016/05/1.jpg" alt="Salon Saint Catherine">
+          </div>
+          <div class="salon-info">
+            <h4>Saint Catherine</h4>
+            <p><i class="fas fa-map-pin me-2"></i>13007 Marseille</p>
+            <a href="#" class="salon-link" data-focus="saint-catherine">Voir sur la carte <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Reservation Section -->
+<section class="reservation-section" id="reservation">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-lg-6" data-aos="fade-right">
+        <span class="section-subtitle">Réservation</span>
+        <h2 class="section-title text-white">
+          Prenez<br><span class="text-gold">Rendez-vous</span>
+        </h2>
+        <p class="reservation-text">
+          Réservez votre créneau en quelques clics et profitez d'une expérience unique
+          dans l'un de nos salons. Notre équipe de maîtres barbiers vous attend.
+        </p>
+        <div class="reservation-features">
+          <div class="res-feature">
+            <i class="fas fa-check-circle"></i>
+            <span>Réservation en ligne 24h/24</span>
+          </div>
+          <div class="res-feature">
+            <i class="fas fa-check-circle"></i>
+            <span>Confirmation immédiate</span>
+          </div>
+          <div class="res-feature">
+            <i class="fas fa-check-circle"></i>
+            <span>Rappel par SMS</span>
+          </div>
+          <div class="res-feature">
+            <i class="fas fa-check-circle"></i>
+            <span>Annulation gratuite</span>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-6" data-aos="fade-left">
+        <div class="reservation-card">
+          <h3>Réserver maintenant</h3>
+          <form class="reservation-form">
+            <div class="mb-3">
+              <label class="form-label">Choisir un salon</label>
+              <select class="form-select">
+                <option value="">Sélectionnez un salon</option>
+                <optgroup label="Paris">
+                  <option value="apennins">Apennins - 75017</option>
+                  <option value="coetlogon">Coëtlogon - 75006</option>
+                  <option value="folie">Folie - 75011</option>
+                  <option value="trudaine">Trudaine - 75009</option>
+                  <option value="seche">Séché - 75015</option>
+                  <option value="gambetta">Gambetta - 75020</option>
+                  <option value="turenne">Turenne - 75003</option>
+                  <option value="bergere">Bergère - 75009</option>
+                  <option value="longchamp">Longchamp - 75016</option>
+                </optgroup>
+                <optgroup label="Marseille">
+                  <option value="saint-catherine">Saint Catherine - 13007</option>
+                </optgroup>
+              </select>
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Prestation souhaitée</label>
+              <select class="form-select">
+                <option value="">Sélectionnez une prestation</option>
+                <option value="coupe">Coupe Homme - 35€</option>
+                <option value="coupe-barbe">Coupe & Barbe - 55€</option>
+                <option value="barbe">Taille de Barbe - 25€</option>
+                <option value="rasage">Rasage Traditionnel - 40€</option>
+                <option value="enfant">Coupe Enfant - 20€</option>
+                <option value="prestige">Forfait Prestige - 85€</option>
+              </select>
+            </div>
+            <div class="row">
+              <div class="col-md-6 mb-3">
+                <label class="form-label">Date</label>
+                <input type="date" class="form-control">
+              </div>
+              <div class="col-md-6 mb-3">
+                <label class="form-label">Heure</label>
+                <select class="form-select">
+                  <option value="">Choisir une heure</option>
+                  <option value="09:00">09:00</option>
+                  <option value="09:30">09:30</option>
+                  <option value="10:00">10:00</option>
+                  <option value="10:30">10:30</option>
+                  <option value="11:00">11:00</option>
+                  <option value="11:30">11:30</option>
+                  <option value="14:00">14:00</option>
+                  <option value="14:30">14:30</option>
+                  <option value="15:00">15:00</option>
+                  <option value="15:30">15:30</option>
+                  <option value="16:00">16:00</option>
+                  <option value="16:30">16:30</option>
+                  <option value="17:00">17:00</option>
+                  <option value="17:30">17:30</option>
+                  <option value="18:00">18:00</option>
+                  <option value="18:30">18:30</option>
+                  <option value="19:00">19:00</option>
+                </select>
+              </div>
+            </div>
+            <button type="submit" class="btn btn-gold btn-lg w-100">
+              <i class="fas fa-calendar-check me-2"></i>Confirmer la réservation
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Gift Cards Section -->
+<section class="gift-section" id="gift">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-lg-6 order-lg-2" data-aos="fade-left">
+        <div class="gift-image">
+          <img src="https://les-maitres-barbiers-perruquiers.fr/wp-content/uploads/2021/10/PXL_20210518_121312753_2.jpg" alt="Carte cadeau">
+        </div>
+      </div>
+      <div class="col-lg-6 order-lg-1" data-aos="fade-right">
+        <span class="section-subtitle">Idée Cadeau</span>
+        <h2 class="section-title">
+          Offrez une<br><span class="text-gold">Expérience Unique</span>
+        </h2>
+        <p class="gift-text">
+          Faites plaisir à vos proches avec nos cartes cadeaux. Un présent original
+          pour découvrir l'art du barbier traditionnel dans nos salons d'exception.
+        </p>
+        <ul class="gift-features">
+          <li><i class="fas fa-gift me-3"></i>Montant personnalisable</li>
+          <li><i class="fas fa-envelope me-3"></i>Envoi par email ou courrier</li>
+          <li><i class="fas fa-clock me-3"></i>Validité 1 an</li>
+          <li><i class="fas fa-store me-3"></i>Utilisable dans tous nos salons</li>
+        </ul>
+        <%= link_to cartes_cadeaux_path, class: "btn btn-gold btn-lg" do %>
+          <i class="fas fa-gift me-2"></i>Commander une carte cadeau
+        <% end %>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Contact Section -->
+<section class="contact-section" id="contact">
+  <div class="container">
+    <div class="row justify-content-center mb-5">
+      <div class="col-lg-8 text-center">
+        <span class="section-subtitle" data-aos="fade-up">Contact</span>
+        <h2 class="section-title" data-aos="fade-up" data-aos-delay="100">
+          Restons en<br><span class="text-gold">Contact</span>
+        </h2>
+      </div>
+    </div>
+
+    <div class="row g-4">
+      <div class="col-lg-4" data-aos="fade-up" data-aos-delay="100">
+        <div class="contact-card">
+          <div class="contact-icon">
+            <i class="fas fa-phone-alt"></i>
+          </div>
+          <h4>Téléphone</h4>
+          <p>Du lundi au samedi<br>9h - 19h</p>
+          <a href="tel:+33123456789" class="contact-link">01 23 45 67 89</a>
+        </div>
+      </div>
+
+      <div class="col-lg-4" data-aos="fade-up" data-aos-delay="200">
+        <div class="contact-card">
+          <div class="contact-icon">
+            <i class="fas fa-envelope"></i>
+          </div>
+          <h4>Email</h4>
+          <p>Réponse sous 24h<br>ouvrées</p>
+          <a href="mailto:contact@maitres-barbiers.fr" class="contact-link">contact@maitres-barbiers.fr</a>
+        </div>
+      </div>
+
+      <div class="col-lg-4" data-aos="fade-up" data-aos-delay="300">
+        <div class="contact-card">
+          <div class="contact-icon">
+            <i class="fab fa-whatsapp"></i>
+          </div>
+          <h4>WhatsApp</h4>
+          <p>Réponse rapide<br>7j/7</p>
+          <a href="https://chat.whatsapp.com/KR1EkubcKUW6J1SeH1zvUS" target="_blank" rel="noopener noreferrer" class="contact-link">Nous contacter</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="site-footer">
+  <div class="footer-top">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <div class="footer-brand">
+            <span class="brand-main">Les Maîtres</span>
+            <span class="brand-sub">Barbiers Perruquiers</span>
+          </div>
+          <p class="footer-description">
+            L'excellence du savoir-faire barbier depuis notre création.
+            Une expérience unique dans des salons d'exception à Paris et Marseille.
+          </p>
+          <div class="footer-social">
+            <a href="https://www.instagram.com/lesmaitresbarbiersperruquiers/" target="_blank" rel="noopener noreferrer" class="social-link"><i class="fab fa-instagram"></i></a>
+            <a href="https://www.facebook.com/lesmaitresbarbiersperruquiers" target="_blank" rel="noopener noreferrer" class="social-link"><i class="fab fa-facebook-f"></i></a>
+          </div>
+        </div>
+
+        <div class="col-lg-2 col-md-6">
+          <h5 class="footer-title">Navigation</h5>
+          <ul class="footer-links">
+            <li><a href="#about">Notre Histoire</a></li>
+            <li><a href="#services">Nos Services</a></li>
+            <li><a href="#salons">Nos Salons</a></li>
+            <li><a href="#reservation">Réserver</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-2 col-md-6">
+          <h5 class="footer-title">Services</h5>
+          <ul class="footer-links">
+            <li><a href="#services">Coupe Homme</a></li>
+            <li><a href="#services">Taille de Barbe</a></li>
+            <li><a href="#services">Rasage Traditionnel</a></li>
+            <li><%= link_to "Cartes Cadeaux", cartes_cadeaux_path %></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-2 col-md-6">
+          <h5 class="footer-title">Informations</h5>
+          <ul class="footer-links">
+            <li><%= link_to "Franchise", franchise_path %></li>
+            <li><%= link_to "Formation", formation_path %></li>
+            <li><%= link_to "Recrutement", recrutement_path %></li>
+            <li><a href="https://les-maitres-barbiers-perruquiers.fr/blog/" target="_blank" rel="noopener noreferrer">Blog</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-2 col-md-6">
+          <h5 class="footer-title">Plus</h5>
+          <ul class="footer-links">
+            <li><%= link_to "Contact", contact_path %></li>
+            <li><%= link_to "Événementiel", evenementiel_path %></li>
+            <li><a href="https://elvisetbrad.com" target="_blank" rel="noopener noreferrer">Boutique en ligne</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-md-6">
+          <p class="copyright">
+            &copy; <%= Time.current.year %> Les Maîtres Barbiers Perruquiers. Tous droits réservés.
+          </p>
+        </div>
+        <div class="col-md-6 text-md-end">
+          <div class="footer-legal">
+            <%= link_to "Mentions légales", mentions_legales_path %> |
+            <%= link_to "CGV", cgv_path %>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>

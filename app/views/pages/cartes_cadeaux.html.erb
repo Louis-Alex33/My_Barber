@@ -1,0 +1,155 @@
+<!-- Page Header -->
+<section class="page-header">
+  <div class="container">
+    <p class="page-subtitle">Offrez du style</p>
+    <h1 class="page-title">Cartes <span class="text-gold">Cadeaux</span></h1>
+    <nav aria-label="breadcrumb">
+      <ol class="breadcrumb">
+        <li class="breadcrumb-item"><%= link_to "Accueil", root_path %></li>
+        <li class="breadcrumb-item active" aria-current="page">Cartes Cadeaux</li>
+      </ol>
+    </nav>
+  </div>
+</section>
+
+<!-- Page Content -->
+<section class="page-content">
+  <div class="container">
+    <div class="row mb-5">
+      <div class="col-lg-8 mx-auto text-center">
+        <h2 class="section-title" style="display: inline-block;">Le cadeau parfait</h2>
+        <p class="mt-4">
+          Offrez à vos proches une expérience unique chez Les Maîtres Barbiers Perruquiers. Nos cartes cadeaux sont valables dans tous nos salons à Paris et Marseille, pour toutes nos prestations et produits.
+        </p>
+      </div>
+    </div>
+
+    <!-- Gift Card Options -->
+    <div class="row g-4 mb-5">
+      <div class="col-md-6 col-lg-3">
+        <div class="gift-card-option h-100 text-center">
+          <div class="amount">30€</div>
+          <p class="description">Coupe classique</p>
+          <small style="color: #999;">Idéal pour une première découverte</small>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3">
+        <div class="gift-card-option h-100 text-center">
+          <div class="amount">50€</div>
+          <p class="description">Coupe + Barbe</p>
+          <small style="color: #999;">Notre prestation la plus populaire</small>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3">
+        <div class="gift-card-option h-100 text-center" style="border-color: #C9A227;">
+          <div class="amount">80€</div>
+          <p class="description">Forfait Premium</p>
+          <small style="color: #999;">Coupe + Barbe + Soins</small>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3">
+        <div class="gift-card-option h-100 text-center">
+          <div class="amount">100€</div>
+          <p class="description">Carte Liberté</p>
+          <small style="color: #999;">À utiliser comme bon lui semble</small>
+        </div>
+      </div>
+    </div>
+
+    <!-- Custom Amount -->
+    <div class="row mb-5">
+      <div class="col-lg-6 mx-auto">
+        <div class="gift-card-option text-center" style="background: #F5F5F0;">
+          <h4 style="font-family: 'Playfair Display', serif; color: #0A1628; margin-bottom: 1rem;">Montant personnalisé</h4>
+          <p class="description" style="color: #666;">Choisissez le montant de votre choix entre 20€ et 500€</p>
+          <div class="d-flex justify-content-center align-items-center gap-3 mt-3">
+            <span style="font-weight: 600; color: #0A1628;">20€</span>
+            <input type="range" class="form-range" min="20" max="500" step="10" value="100" style="width: 200px;" id="customAmount">
+            <span style="font-weight: 600; color: #0A1628;">500€</span>
+          </div>
+          <p class="mt-2" style="font-size: 1.5rem; font-weight: 600; color: #C9A227;" id="selectedAmount">100€</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- How it works -->
+    <div class="row mb-5">
+      <div class="col-lg-10 mx-auto">
+        <h2 class="section-title text-center mb-5" style="display: block;">
+          Comment ça marche ?
+          <span style="display: block; width: 60px; height: 3px; background: #C9A227; margin: 1rem auto 0;"></span>
+        </h2>
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="text-center">
+              <div style="width: 80px; height: 80px; background: #C9A227; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 1.5rem;">
+                <span style="font-family: 'Playfair Display', serif; font-size: 2rem; color: #0A1628; font-weight: 600;">1</span>
+              </div>
+              <h4 style="font-family: 'Playfair Display', serif; color: #0A1628;">Choisissez</h4>
+              <p style="color: #666;">Sélectionnez le montant de votre carte cadeau</p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="text-center">
+              <div style="width: 80px; height: 80px; background: #C9A227; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 1.5rem;">
+                <span style="font-family: 'Playfair Display', serif; font-size: 2rem; color: #0A1628; font-weight: 600;">2</span>
+              </div>
+              <h4 style="font-family: 'Playfair Display', serif; color: #0A1628;">Personnalisez</h4>
+              <p style="color: #666;">Ajoutez un message personnalisé pour le destinataire</p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="text-center">
+              <div style="width: 80px; height: 80px; background: #C9A227; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 1.5rem;">
+                <span style="font-family: 'Playfair Display', serif; font-size: 2rem; color: #0A1628; font-weight: 600;">3</span>
+              </div>
+              <h4 style="font-family: 'Playfair Display', serif; color: #0A1628;">Offrez</h4>
+              <p style="color: #666;">Recevez la carte par email ou retirez-la en salon</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Benefits -->
+    <div class="row">
+      <div class="col-lg-8 mx-auto">
+        <div class="content-section">
+          <h2 class="section-title">Avantages des cartes cadeaux</h2>
+          <ul>
+            <li>Valable 12 mois à compter de la date d'achat</li>
+            <li>Utilisable dans tous nos salons (Paris & Marseille)</li>
+            <li>Pour toutes nos prestations et produits</li>
+            <li>Envoi immédiat par email ou retrait en salon</li>
+            <li>Possibilité d'ajouter un message personnalisé</li>
+            <li>Emballage cadeau disponible en salon</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA Section -->
+<section class="cta-section">
+  <div class="container">
+    <h3>Prêt à faire plaisir ?</h3>
+    <p>Rendez-vous dans l'un de nos salons pour acheter votre carte cadeau</p>
+    <%= link_to contact_path, class: "btn btn-gold btn-lg" do %>
+      <i class="fas fa-gift me-2"></i>Trouver un salon
+    <% end %>
+  </div>
+</section>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  const slider = document.getElementById('customAmount');
+  const display = document.getElementById('selectedAmount');
+
+  if (slider && display) {
+    slider.addEventListener('input', function() {
+      display.textContent = this.value + '€';
+    });
+  }
+});
+</script>

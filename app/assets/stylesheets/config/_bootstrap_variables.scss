@@ -1,28 +1,57 @@
-// This is where you override default Bootstrap variables
-// 1. Find all Bootstrap variables that you can override at the end of each component's documentation under the `Sass variables` anchor
-// e.g. here are the ones you can override for the navbar https://getbootstrap.com/docs/5.3/components/navbar/#sass-variables
-// 2. These variables are defined with default value (see https://robots.thoughtbot.com/sass-default)
-// 3. You can override them below!
+// Premium Barbershop Bootstrap Overrides
 
 // General style
 $font-family-sans-serif: $body-font;
 $headings-font-family:   $headers-font;
-$body-bg:                $light-gray;
+$body-bg:                $white;
 $font-size-base:         1rem;
+$line-height-base:       1.7;
 
-// Colors
-$body-color: $gray;
-$primary:    $blue;
-$success:    $green;
-$info:       $yellow;
-$danger:     $red;
-$warning:    $orange;
+// Colors - Premium palette
+$body-color:  $charcoal;
+$primary:     $gold;
+$secondary:   $navy;
+$success:     $green;
+$info:        $navy-light;
+$danger:      $red;
+$warning:     $copper;
+$light:       $cream;
+$dark:        $charcoal;
 
-// Buttons & inputs' radius
-$border-radius-sm:            .0625rem;
-$border-radius:               .125rem;
-$border-radius-lg:            .25rem;
-$border-radius-xl:            .5rem;
-$border-radius-xxl:           1rem;
+// Typography
+$headings-font-weight:   600;
+$headings-color:         $navy;
+$headings-margin-bottom: 1rem;
+$h1-font-size:           3.5rem;
+$h2-font-size:           2.5rem;
+$h3-font-size:           1.75rem;
+$h4-font-size:           1.25rem;
 
-// Override other variables below!
+// Buttons & inputs' radius - Slightly rounded for elegance
+$border-radius-sm:       .25rem;
+$border-radius:          .375rem;
+$border-radius-lg:       .5rem;
+$border-radius-xl:       .75rem;
+$border-radius-xxl:      1rem;
+
+// Buttons
+$btn-padding-y:          .75rem;
+$btn-padding-x:          2rem;
+$btn-font-weight:        500;
+$btn-border-radius:      0;
+
+// Navbar
+$navbar-padding-y:       1rem;
+$navbar-nav-link-padding-x: 1.25rem;
+
+// Links
+$link-color:             $gold;
+$link-decoration:        none;
+$link-hover-color:       $gold-light;
+
+// Cards
+$card-border-radius:     0;
+$card-border-width:      0;
+
+// Transitions
+$transition-base:        all 0.3s ease-in-out;
